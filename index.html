@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home & Events | NMSC – Navi Mumbai Sports Club</title>
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@600;700;800&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<div id="header"></div>
+
+<!-- HERO: text + photo slider (slides are in js/data.js → SLIDES) -->
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="badge">Student-Led Sports Community · Navi Mumbai</span>
+    <h1>Every Sport. Every Athlete. <span class="grad">Every Opportunity.</span></h1>
+    <p class="lead">We are building Navi Mumbai’s strongest college sports platform—where students compete, train, learn, and get the recognition they deserve.</p>
+    <a class="btn" href="#upcoming">Register for Next Event</a>
+    <a class="btn ghost" href="past-events.html">Explore Past Events</a>
+  </div>
+  <div id="slider" class="carousel"></div>
+</div></section>
+
+<!-- QUICK FACTS -->
+<div class="wrap"><div class="facts">
+  <div class="fact hov"><b>Aug 2026</b><span>Founded</span></div>
+  <div class="fact hov"><b>2</b><span>Events Hosted</span></div>
+  <div class="fact hov"><b>100%</b><span>Student-Led</span></div>
+  <div class="fact hov"><b>All</b><span>Sports Welcome</span></div>
+</div></div>
+
+<!-- UPCOMING EVENTS: copy a whole <article> block to add another -->
+<section class="sec" id="upcoming"><div class="wrap">
+  <div class="head"><span class="eyebrow">What’s Next</span>
+    <h2>Upcoming Events &amp; Registrations</h2>
+    <p>Grab your spot early. Limited slots are available for upcoming competitions.</p></div>
+  <div class="two">
+    <article class="upcard hov">
+      <div class="uphead"><span class="tag soon">Coming Soon</span><span class="upicon">🏅</span></div>
+      <div class="upbody">
+        <h3>Inter-College Multi-Sport &amp; Fitness Camp</h3>
+        <ul class="chips"><li>📍 Kamothe / Panvel / Nerul</li><li>🗓️ Date to be announced</li><li>🎓 College students</li></ul>
+        <p>Stay tuned for our next training camp and tournament announcement. Follow @nmsc.offcial on Instagram so you never miss an update.</p>
+        <a class="btn" data-insta target="_blank" rel="noopener">Follow on Instagram</a>
+      </div>
+    </article>
+    <article class="upcard hov">
+      <div class="uphead"><span class="tag soon">Open for Everyone</span><span class="upicon">🙌</span></div>
+      <div class="upbody">
+        <h3>Volunteer with NMSC</h3>
+        <ul class="chips"><li>📍 Navi Mumbai</li><li>🤝 Students &amp; youth</li><li>🏟️ Event-day crew</li></ul>
+        <p>Love sports and want to help run the next NMSC event? Join our volunteer crew and become part of the team behind the tournaments.</p>
+        <a class="btn" data-wa target="_blank" rel="noopener">Message us on WhatsApp</a>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<!-- MORE THAN JUST TOURNAMENTS -->
+<section class="sec alt"><div class="wrap">
+  <div class="head c"><span class="eyebrow">What You Can Be a Part Of</span><h2>More Than Just Tournaments</h2></div>
+  <div class="four">
+    <article class="feature hov"><span class="fnum">01</span><span class="ficon">🏆</span><h3>Sports Events &amp; Tournaments</h3><p>Competitive local tournaments across popular and underrepresented sports.</p></article>
+    <article class="feature hov"><span class="fnum">02</span><span class="ficon">💪</span><h3>Training Camps &amp; Fitness</h3><p>Structured conditioning sessions and fitness activities led by experienced trainers.</p></article>
+    <article class="feature hov"><span class="fnum">03</span><span class="ficon">🎙️</span><h3>Sports Podcasts &amp; Talks</h3><p>Real conversations and athlete interactions sharing local sports journeys.</p></article>
+    <article class="feature hov"><span class="fnum">04</span><span class="ficon">🌟</span><h3>Coaching &amp; Recognition</h3><p>Guidance from sports professionals and a stage to showcase your athletic talent.</p></article>
+  </div>
+</div></section>
+
+<!-- SPONSORS (centered; edit in js/data.js → SPONSORS) -->
+<section class="sec"><div class="wrap">
+  <div class="head c"><span class="eyebrow">Backed By</span><h2>Our Sponsors &amp; Partners</h2>
+    <p>Thank you to the partners who power NMSC athletes.</p></div>
+  <div class="sponsors" id="sponsors"></div>
+</div></section>
+
+<div id="footer"></div>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body></html>
